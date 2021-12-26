@@ -33,6 +33,7 @@ Streams that are required in multiple places in the app:
 - StockPricesUpdates
 - TransactionUpdates
 - NotificationUpdates
+- GamestateUpdates
 <br>...
 
 All these streams along with `stockListMap` and `subscriptionIds` are stored in `GlobalStreams` class from [global_streams.dart](https://github.com/delta/dalal-street-client/blob/master/lib/global_streams.dart)
